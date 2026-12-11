@@ -123,7 +123,7 @@ Open [http://localhost:3000](http://localhost:3000).
 
 For local PostgreSQL testing, copy `.env.example` to `.env.local` and set `DATABASE_URL`. Otherwise, local JSON persistence is used.
 
-## 8. Tell Us How You Think
+## 8. Few Questions
 
 ### 1. How did you model employees, brands, processes, pods, and their relationships?
 
