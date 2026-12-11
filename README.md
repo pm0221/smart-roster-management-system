@@ -6,8 +6,7 @@
 > and review workforce workload and fairness.
 
 **Live deployment:**
-https://smart-roster-management-system-rust.vercel.app\
-**Repository:** https://github.com/pm0221/smart-roster-management-system
+https://smart-roster-management-system-rust.vercel.app\](https://smart-roster-management-system-xtvyvghv8-pa-48f5.vercel.app
 
 > **Deployment note:** The application has been deployed to Vercel.
 > Confirm that the production database connection is healthy before
