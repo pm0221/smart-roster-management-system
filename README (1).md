@@ -3,7 +3,6 @@
 A web-based workforce planning system for D2C Customer Experience (CX) operations. It helps operations teams generate monthly rosters, maintain brand and process coverage, detect scheduling conflicts, and manage workforce capacity.
 
 **Live Demo:** [Smart Roster Management System](https://smart-roster-management-system-rust.vercel.app/)  
-**GitHub Repository:** [pm0221/smart-roster-management-system](https://github.com/pm0221/smart-roster-management-system)
 
 > The production application requires a valid PostgreSQL `DATABASE_URL`. Verify the live dashboard and `/api/state` endpoint after deployment.
 
